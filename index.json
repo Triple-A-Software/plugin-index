@@ -456,6 +456,15 @@
     },
     {
       "plugin_name": "event-registration",
+      "version": "1.1.0",
+      "url": "https://github.com/Triple-A-Software/event-registration/releases/download/1.1.0/event-registration-1.1.0.tar.gz",
+      "hash": "sha256:721ad606846f52c137293b8b6976396005a4e1ea043c15d1b50e7538e3174984",
+      "hero_image_url": "https://cdn.jsdelivr.net/gh/Triple-A-Software/event-registration@1.1.0/assets/hero.png",
+      "published_at": "2026-12-01T00:00:00Z",
+      "description": "Registrations for your events and blog articles: capacity and free spots on the page, an automatic waitlist, a cancel link in every confirmation mail and CSV export in the admin."
+    },
+    {
+      "plugin_name": "event-registration",
       "version": "1.0.0",
       "url": "https://github.com/Triple-A-Software/event-registration/releases/download/1.0.0/event-registration-1.0.0.tar.gz",
       "hash": "sha256:8372a736a049525e1cec3e8573bfcc90feda67a9726f644ae56d9ad6cbe811d2",
